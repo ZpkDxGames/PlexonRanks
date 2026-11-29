@@ -2,7 +2,7 @@
 
 Premium, configuration-driven progression for PlexonCraft.
 
-Current stable line: **3.0.0**.
+Download `PlexonRanks-3.0.2.jar` and its checksum from the [3.0.2 release](https://github.com/ZpkDxGames/PlexonRanks/releases/tag/v3.0.2). This release aligns the bundled rank ladder with the permissions owned by PlexonUtility, PlexonTravel, PlexonChats, and PlexonHomes.
 
 ## Runtime requirements
 
